@@ -1,4 +1,4 @@
-## MobiCommerce represents A FREE WEBINAR.
+## MobiCommerce Represents A FREE WEBINAR.
 
 ![](https://www.mobicommerce.net/wp-content/uploads/2017/06/webinar-on-mobicommerce-product-tour.jpg)
 
