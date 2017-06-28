@@ -6,4 +6,4 @@ Wondering how to create an app for Magento or PrestaShop store within a few hour
 
 ### Join our free webinar on building a mobile app in 48 hours.
 
-Get Registered Now.
+Get Registered Now...https://goo.gl/Em6js4
